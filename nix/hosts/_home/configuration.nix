@@ -85,6 +85,7 @@
       "slskd"
       "cups"
       "grafana"
+      "suwayomi"
     ];
 
     time.timeZone = "Europe/Lisbon";

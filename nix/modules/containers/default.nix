@@ -24,6 +24,7 @@
       config.flake.modules.nixos.homelab-containers-sonarr
       config.flake.modules.nixos.homelab-containers-torrent
       config.flake.modules.nixos.homelab-containers-traefik
+      config.flake.modules.nixos.homelab-containers-suwayomi
     ];
   };
 }
