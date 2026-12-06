@@ -36,6 +36,10 @@
         enable = true;
         extraPackages = [ pkgs.mangohud ];
       };
+      appimage = {
+        enable = true;
+        binfmt = true;
+      };
     };
   };
 }
