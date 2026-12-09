@@ -21,7 +21,7 @@
       };
 
       virtualisation.oci-containers.containers.cups = {
-        image = "docker.io/anujdatar/cups:26.11.01@sha256:c907a6a8cae0fc82578d25fcd302c8002fc98e0d0b1f481490d3f947c175f206";
+        image = "docker.io/anujdatar/cups:26.12.01@sha256:410ae545b86c1d1a363d1aace11fe919f6cec1a3a1f138a72f04860b43fa6f8b";
         autoStart = true;
         volumes = [
           "/var/run/dbus:/var/run/dbus"
