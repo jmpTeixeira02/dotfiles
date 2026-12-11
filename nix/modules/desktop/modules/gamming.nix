@@ -9,6 +9,7 @@
 
         deadlock-mod-manager
         steamcmd
+        epic-games-launcher
       ];
 
       programs.mangohud = {
