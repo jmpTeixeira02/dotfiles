@@ -4,7 +4,7 @@
 "Mod+T" = { action = "spawn env GTK_IM_MODULE=simple ghostty", repeat = false }
 "Mod+B" = { action = "spawn zen-beta", repeat = false }
 "Mod+Q" = { action = "window-close", repeat = false }
-"Mod+Alt+E" = { action = "spawn nautilus", repeat = false }
+"Mod+Alt+E" = { action = "spawn luciole", repeat = false }
 "Mod+Shift+Alt+Q" = { action = "session-quit", repeat = false }
 
 "Mod+O" = { action = "overview-toggle", repeat = false }

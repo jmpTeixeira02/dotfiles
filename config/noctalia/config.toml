@@ -701,7 +701,7 @@ source = "community"
 wallpaper_scheme = "m3-content"
 
     [theme.templates]
-    builtin_ids = [ "btop", "gtk4", "umbriel" ]
+    builtin_ids = [ "btop", "gtk4", "luciole", "umbriel" ]
     community_ids = []
 
 [wallpaper]
@@ -746,5 +746,5 @@ title_scroll = "always"
 
 [widget.tray]
 drawer = true
-pinned = [ "zapfast" ]
+pinned = [ "zapfast", "ZapZap" ]
 scale = 1.4000000000000001
