@@ -1,26 +1,26 @@
 [[workspace]]
 name = "browser"
-output = "DP-1"
+home_output = "DP-1"
 
 [[workspace]]
 name = "terminal"
-output = "DP-1"
+home_output = "DP-1"
 
 [[workspace]]
 name = "steam"
-output = "DP-1"
+home_output = "DP-1"
 
 [[workspace]]
 name = "chat"
-output = "DP-2"
+home_output = "DP-2"
 
 [[workspace]]
 name = "music"
-output = "DP-2"
+home_output = "DP-2"
 
 [[workspace]]
 name = "email"
-output = "DP-2"
+home_output = "DP-2"
 
 [[window_rule]]
 match.at_startup = true
