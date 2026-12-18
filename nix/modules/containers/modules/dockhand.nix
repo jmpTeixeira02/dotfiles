@@ -8,7 +8,7 @@
       ];
 
       virtualisation.oci-containers.containers.dockhand = {
-        image = "docker.io/fnsys/dockhand:v1.0.60@sha256:b8aed678af7563680d561db297fe513857c9adc263cc39e373c3434f0d1532e2";
+        image = "docker.io/fnsys/dockhand:v1.0.61@sha256:c6ea8aaa6e07625af5eedc4ccabd69527ae7e76e13c6afe25e38c4819cd96f80";
         autoStart = true;
         volumes = [
           "/var/run/podman/podman.sock:/var/run/docker.sock:ro"

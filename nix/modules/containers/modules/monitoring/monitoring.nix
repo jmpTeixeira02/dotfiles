@@ -225,7 +225,7 @@
           ];
         };
         prometheus = {
-          image = "docker.io/prom/prometheus:v3.16.0@sha256:e04987641b57704f408e31f6373ba4138ecf27cb4a165d24aabb6c38fddd0f06";
+          image = "docker.io/prom/prometheus:v3.17.0@sha256:a6f2ddb4d32d78318cb4b13444db5bc15121785be19b74599ae1067a9a20761c";
           autoStart = true;
           user = "1000:1000";
           cmd = [
@@ -265,7 +265,7 @@
           ];
         };
         tempo = {
-          image = "docker.io/grafana/tempo:3.1.1@sha256:64e2fbd56d9c2b3412a4b430a58ea59e91a670b1e75f920a0c702213ad145044";
+          image = "docker.io/grafana/tempo:3.1.2@sha256:9864b014568ad47fb5e8aab0a7b177c93fd4c0de73d80b2d7375a17cf0b0a731";
           autoStart = true;
           user = "1000:1000";
           volumes = [
@@ -305,7 +305,7 @@
           ];
         };
         otel-collector = {
-          image = "docker.io/otel/opentelemetry-collector-contrib:0.166.0@sha256:3e18fe04181de50bdd72e23ad4a4d6214b54351e63d496f1c58127cc4541ad7f";
+          image = "docker.io/otel/opentelemetry-collector-contrib:0.167.0@sha256:f563e1c93442c64c14b6922c9ec92ef611b74af509987e17014e685d64f2b8d0";
           autoStart = true;
           extraOptions = [
             "--user=0"

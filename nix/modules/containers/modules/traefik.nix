@@ -28,7 +28,7 @@
       ];
 
       virtualisation.oci-containers.containers.traefik = {
-        image = "docker.io/traefik:v3.8.1@sha256:e7db1d52872c35deece0a5094549bd49ff8f63f940b88b92b9fc6a48a80c729a";
+        image = "docker.io/traefik:v3.8.3@sha256:06107e29a84b949f5c194b49407c5d09370ebc7e43d4fb1ae2b4652231cf7fb7";
         autoStart = true;
         ports = [
           "80:80"
