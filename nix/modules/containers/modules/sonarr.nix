@@ -23,7 +23,7 @@
       ];
 
       virtualisation.oci-containers.containers.sonarr = {
-        image = "ghcr.io/linuxserver/sonarr:4.0.20@sha256:b1741c12b620ed9345bafd5b0266c28ac8c44b46a3ee8548ab0f15c501d54156";
+        image = "ghcr.io/linuxserver/sonarr:4.0.20@sha256:cc6192b35a9e29b784f7ea5f5d0aed048efbecc31289283c502814c51cb56ec7";
         autoStart = true;
         user = "1000:1000";
         volumes = [
