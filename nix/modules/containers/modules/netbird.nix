@@ -20,7 +20,7 @@
       ];
 
       virtualisation.oci-containers.containers.netbird = {
-        image = "ghcr.io/netbirdio/netbird:0.85.2-rootless-ubi@sha256:8de88fb2bbbfb01354a3c050637a35fbc8cc181d5ece5443cadb4b149a998533";
+        image = "ghcr.io/netbirdio/netbird:0.86.0-rootless-ubi@sha256:feef0fea8aa283f97da8a41579485b5f44d9e49446a82af1e5aa9cebba3ae5b2";
         autoStart = true;
         volumes = [
           "${config.mySystem.serviceData}/netbird:/config:rw"
