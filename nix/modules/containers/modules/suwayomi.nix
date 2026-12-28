@@ -14,7 +14,7 @@
       ];
 
       virtualisation.oci-containers.containers.suwayomi = {
-        image = "ghcr.io/suwayomi/suwayomi-server:v2.4.2512@sha256:27dd1b51c0497b8ed4ed7c22f8564483990ce04b376cacb73eab419e80022b75";
+        image = "ghcr.io/suwayomi/suwayomi-server:v2.4.2539@sha256:cdd2876a0c04ec42f9edccc7d6532109cbae4189c08d6de2b7bbc2ce55981e0d";
         autoStart = true;
         volumes = [
           "${config.mySystem.poolMount}/downloads/manga:/home/suwayomi/.local/share/Tachidesk/downloads:rw"
