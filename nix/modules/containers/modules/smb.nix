@@ -19,7 +19,7 @@
       };
 
       virtualisation.oci-containers.containers.smb = {
-        image = "docker.io/dockurr/samba:4.23.10@sha256:2a0452a12b7a244a22f18d0f233101bb8d4952b5500ae263905e3b9dad3bf2ae";
+        image = "docker.io/dockurr/samba:4.25.4@sha256:ae1d2dc67d3d294aca50a54cba56f9a3b0bd3417089b006432b2bcb934673d93";
         autoStart = true;
         volumes = [
           "${config.mySystem.poolMount}:/storage:rw"
