@@ -23,7 +23,7 @@
       ];
 
       virtualisation.oci-containers.containers.radarr = {
-        image = "ghcr.io/linuxserver/radarr:6.4.4@sha256:7a20f20de63706eee2ff6e4ac1f989a70c961f456aa47ccb6c78f2bb7657d9ae";
+        image = "ghcr.io/linuxserver/radarr:7.1.2@sha256:19c62708aa10459ab1a71261e0b3d4827f619a08a6b0d9b10deea854b587f25a";
         autoStart = true;
         user = "1000:1000";
         volumes = [
