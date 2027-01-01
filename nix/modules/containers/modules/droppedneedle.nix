@@ -32,7 +32,7 @@
       ];
 
       virtualisation.oci-containers.containers.droppedneedle = {
-        image = "ghcr.io/droppedneedle/droppedneedle:v2.15.0@sha256:6d58d829cc5aa29e5de95933ba1ce46f249ccf7ef3ed437c643231b771d711c5";
+        image = "ghcr.io/droppedneedle/droppedneedle:v3.6.1@sha256:b6e29eaf4f2e5030a0c683ad40406ceeeeea71510c2d4aa9af076436b78cf88b";
         autoStart = true;
         user = "1000:1000";
         volumes = [
